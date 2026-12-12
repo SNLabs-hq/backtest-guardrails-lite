@@ -1,0 +1,9 @@
+{
+  "name": "backtest-guardrails-lite",
+  "description": "Free quant research skills for Claude Code",
+  "owner": { "name": "SNLabs" },
+  "plugins": [
+    { "name": "backtest-guardrails-lite", "source": "./plugins/backtest-guardrails-lite",
+      "description": "lookahead-audit (19-rule leakage scanner) and tearsheet (correct backtest metrics)" }
+  ]
+}
