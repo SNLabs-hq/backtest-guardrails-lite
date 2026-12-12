@@ -1,0 +1,18 @@
+{
+  "name": "backtest-guardrails-lite",
+  "displayName": "Backtest Guardrails Lite",
+  "version": "1.0.0",
+  "description": "Free Claude Code skills: look-ahead bias scanner for backtests and an honest performance tearsheet.",
+  "author": {
+    "name": "SNLabs"
+  },
+  "license": "MIT",
+  "keywords": [
+    "quant",
+    "backtesting",
+    "trading",
+    "lookahead-bias",
+    "data-leakage",
+    "sharpe"
+  ]
+}
